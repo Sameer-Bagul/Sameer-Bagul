@@ -1,106 +1,19 @@
+<!-- Every card is an animated SVG drawn by scripts/render_readme_cards.py and refreshed daily
+     by .github/workflows/update-profile-art.yml. Design: "Three Worlds".
+     Spacing is baked into the SVGs, so keep this block free of blank lines and keep the cards in
+     a row on one line with no spaces between them. -->
 <div align="center">
-  <a href="https://github.com/sameer-bagul">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sameer-bagul/sameer-bagul/refs/heads/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sameer-bagul/sameer-bagul/refs/heads/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/sameer-bagul/sameer-bagul/refs/heads/output/github-contribution-grid-snake.svg">
-</picture>
+<a href="https://www.sameerbagul.com"><img src="./cards/hero.svg" width="100%" alt="Sameer Bagul. AI engineer at Revcloud (Tavilo). I ship production LLM apps, RAG pipelines, and agentic systems, from desktop to cloud." /></a><br>
+<img src="./cards/heatmap.svg" width="100%" alt="Sameer's contribution graph, in blue, refreshed daily" /><br>
+<img src="./cards/activity.svg" width="100%" alt="Contributions in the last 53 weeks, by month, with streak and busiest day" /><br>
+<a href="https://www.sameerbagul.com/projects"><img src="./cards/ship.svg" width="33.333%" alt="SHIP: public repos and production apps" /></a><a href="https://www.sameerbagul.com/achievements"><img src="./cards/win.svg" width="33.333%" alt="WIN: 2x national hackathon winner" /></a><a href="https://www.sameerbagul.com/blog"><img src="./cards/write.svg" width="33.333%" alt="WRITE: AI systems and engineering blog posts" /></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-coding-dark.svg" /><img src="./cards/title-coding-light.svg" width="100%" alt="What I'm building" /></picture><br>
+<a href="https://github.com/Sameer-Bagul/NoteForge-AI"><img src="./cards/repo-noteforge-ai.svg" width="33.333%" alt="NoteForge AI" /></a><a href="https://github.com/Sameer-Bagul/athena-end-to-end-ai-agent"><img src="./cards/repo-athena.svg" width="33.333%" alt="Athena" /></a><a href="https://github.com/Sameer-Bagul/jalsakhi-ai-powered-precision-agriculture-platform"><img src="./cards/repo-jalsakhi.svg" width="33.333%" alt="JalSakhi" /></a><br>
+<a href="https://github.com/Sameer-Bagul/flowframex-releases"><img src="./cards/repo-flowframex.svg" width="33.333%" alt="Flowframex" /></a><a href="https://github.com/Sameer-Bagul/create-e2e-saas"><img src="./cards/repo-create-e2e-saas.svg" width="33.333%" alt="create-e2e-saas" /></a><a href="https://github.com/Sameer-Bagul/Wcareer"><img src="./cards/repo-wcareer.svg" width="33.333%" alt="Wcareer" /></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-writing-dark.svg" /><img src="./cards/title-writing-light.svg" width="100%" alt="Latest writing" /></picture><br>
+<a href="https://www.sameerbagul.com/blog"><img src="./cards/writing.svg" width="100%" alt="Latest articles from sameerbagul.com/blog" /></a>
 </div>
 
----
-
-```console
-sameer@workstation:~$ gitfetch
-
-                   .~vVeZNgQBBBQQg9Ze1v~.
-              `^}%B@@@@@@@@@@@@@@@@@@@@@@8%}=`                 sameer@workstation
-           -Lq#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#qr-              -----------------------
-        .V0@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@0?.           OS: GNU/Linux
-      _l#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#l`         Uptime: 22 years
-    `o@@@@@@@@v^r}P0@@@@@@@@@@@@@@@@@@@@ghlr<r@@@@@@@#o`       Packages: 1030 (pacman)
-   ;0@@@@@@@@0      .?szL?*;!!!!~*|]Vox_      P@@@@@@@@0.      Shell: /bin/zsh
-  ?@@@@@@@@@@q                                z@@@@@@@@@#?     Editors: neovim, vscode
- :@@@@@@@@@@@Q                                R@@@@@@@@@@@"    Home: git@github.com:sameer-bagul
-_g@@@@@@@@@@2-                                `M@@@@@@@@@@0    Work: Hashnode (Bug0)
-a@@@@@@@@@@2                                    v@@@@@@@@@@;   contact information
-#@@@@@@@@@@_                                     @@@@@@@@@@y   -------------------
-@@@@@@@@@@@.                                     @@@@@@@@@@%   Website: sameerbagul.me
-#@@@@@@@@@@r                                    :@@@@@@@@@@s   Github: sameer-bagul
-W@@@@@@@@@@Q`                                  _0@@@@@@@@@@*
-~#@@@@@@@@@@9!                                ,Q@@@@@@@@@@#    mission status
- ;@@@@@@@@@@@@6^.                          `\p@@@@@@@@@@@@~    ---------------------
-  n@@@@@PlVd@@@@#6Vv~_`              `_!?zd#@@@@@@@@@@@@#n     Mission: Scaling Hashnode (Bug0)
-   2#@@@#hr _Y#@@@@@@@#q`          `X#@@@@@@@@@@@@@@@@@#~
-    .d@@@@@D` .n6#@@@#V`             Q@@@@@@@@@@@@@@@@d.
-      x0@@@@0^   `__-                M@@@@@@@@@@@@@@0=
-        =p#@@@#%Il]]L1,              M@@@@@@@@@#V=
-          `vR#@@@@@@@@?              M@@@@@@@@#Pv`
-              "Lf8@@@@v              q@@@#Qa?:
-                  -!v|`              _?v!`
-```
-
-<details>
-  <summary>🧮 about</summary>
-<div>
-<samp>
-<h2 align="center">About Me</h2>
- <p align="center">
-  <a href="github.com/sameer-bagul" target="blank"><img align="center" 
-     src="https://komarev.com/ghpvc/?username=sameer-bagul&style=for-the-badge&label=PROFILE+VIEWS" height="25"
-     alt="views count" /></a>
-  <a href="https://sameerbagul.me/"><img align="center" 
-     src="https://img.shields.io/website?down_message=offline&style=for-the-badge&up_message=online&url=https%3A%2F%2Fsameerbagul.me" height="25"
-     alt="website" /></a>
-  </p>
-  <p align="center">
-    <strong>Full‑Stack & AI Developer · DevOps Engineer</strong><br/>
-    Building scalable, intelligent systems and developer‑first tools.<br/><br/>
-    <a href="https://hashnode.com" target="_blank">
-      <img src="https://img.shields.io/badge/Working%20At-Hashnode%20(Bug0)-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Working at Hashnode" />
-    </a>
-  </p>
- </samp>
-</div>
-</details>
-  
-
-<div>
-<samp>
-  <h2 align="center"> Github stats </h2>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/sameer-bagul/">
-      <img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=sameer-bagul&show_icons=true&theme=rose_pine&hide_border=true" />
-      <img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=sameer-bagul&theme=rose_pine&hide_border=true" />
-    </a>
-  </p>
-  <br>
-</samp>
-</div>
-
-<details>
-  <summary>📈 Latest Activity Graph</summary>
-  <samp>
-  <br/>
-  <h2 align="center"> latest contribution </h2>
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-  <img alt="sameer-bagul's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=sameer-bagul&bg_color=000&color=fff&line=00E676&point=fff&hide_border=true" /></a>
-<br/>
-  </samp>
-  </details>
-
- <p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E7334&center=true&vCenter=true&width=435&lines=Full-Stack+%26+AI+Developer;DevOps+Engineer;Automation+Enthusiast;Working+at+Hashnode+(Bug0)" alt="Typing SVG" /></a></p>
-  
-  
------
-
-[![Skills](https://skillicons.dev/icons?i=alpinejs,anaconda,androidstudio,angular,ansible,apollo,appwrite,arch,arduino,astro,atom,aws,azul,azure,babel,bash,bitbucket,blender,bootstrap,bun,c,cs,cpp,clion,cloudflare,cmake,codepen,css,cypress,d3,dart,debian,deno,devto,discord,bots,discordjs,django,docker,dotnet,dynamodb,eclipse,elasticsearch,electron,ember,express,fastapi,fediverse,figma,firebase,flask,flutter,forth,fortran,gamemakerstudio,gatsby,gcp,git,github,githubactions,gitlab,gmail,gherkin,go,gradle,godot,grafana,graphql,gtk,gulp,haskell,haxe,haxeflixel,heroku,hibernate,html,htmx,idea,ipfs,java,js,jenkins,jest,jquery,kafka,kali,kotlin,ktor,kubernetes,laravel,latex,less,linux,lit,lua,md,mastodon,materialui,matlab,maven,mint,misskey,mongodb,mysql,neovim,nestjs,netlify,nextjs,nginx,nim,nix,nodejs,notion,npm,nuxtjs,obsidian,ocaml,octave,opencv,openshift,openstack,p5js,perl,ps,php,phpstorm,pinia,pkl,plan9,planetscale,pnpm,postgres,postman,powershell,pr,prisma,processing,prometheus,pug,pycharm,py,pytorch,qt,r,rabbitmq,rails,raspberrypi,react,reactivex,redhat,redis,redux,regex,remix,replit,rider,robloxstudio,rocket,rollupjs,ros,ruby,rust,sass,spring,sqlite,stackoverflow,styledcomponents,sublime,supabase,scala,sklearn,selenium,sentry,sequelize,sketchup,solidity,solidjs,svelte,svg,swift,symfony,tailwind,tauri,tensorflow,terraform,threejs,ts,ubuntu,unity,unreal,vercel,vim,visualstudio,vite,vitest,vscode,vue,vuetify,wasm,webflow,webpack,webstorm,windicss,windows,wordpress,yarn)](https://skillicons.dev)
-
-### Find me here
-
-[![linkedin](https://skillicons.dev/icons?i=linkedin)](https://linkedin.com/in/sameer-bagul)
-[![gmail](https://skillicons.dev/icons?i=gmail)](mailto:sameerbagul2004@gmail.com)
-[![github](https://skillicons.dev/icons?i=github)](https://github.com/sameer-bagul)
-[![insta](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/chaossss.ss)
-
-![image](https://user-images.githubusercontent.com/61057666/169029838-74df663d-2e62-4d77-bdff-b43f7d63f00f.png)
+<p align="center">
+<a href="https://www.sameerbagul.com">sameerbagul.com</a> &nbsp;/&nbsp; <a href="https://www.sameerbagul.com/blog">blog</a> &nbsp;/&nbsp; <a href="https://www.sameerbagul.com/projects">projects</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/sameer-bagul">linkedin</a> &nbsp;/&nbsp; <a href="https://github.com/Sameer-Bagul">github</a> &nbsp;/&nbsp; <a href="https://x.com/SameerBagul2004">x</a>
+</p>

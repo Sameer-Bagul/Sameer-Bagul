@@ -1,0 +1,6 @@
+# Local-only dependencies for generating sameer-ascii.svg from a portrait image.
+# Not required by GitHub Actions CI.
+Pillow
+numpy
+opencv-python
+rembg[cpu]

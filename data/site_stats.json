@@ -1,0 +1,59 @@
+{
+  "github": {
+    "public_repos": 143,
+    "followers": 21
+  },
+  "repos": {
+    "NoteForge-AI": {
+      "stars": 0,
+      "forks": 0
+    },
+    "athena-end-to-end-ai-agent": {
+      "stars": 0,
+      "forks": 0
+    },
+    "jalsakhi-ai-powered-precision-agriculture-platform": {
+      "stars": 0,
+      "forks": 4
+    },
+    "flowframex-releases": {
+      "stars": 0,
+      "forks": 0
+    },
+    "create-e2e-saas": {
+      "stars": 1,
+      "forks": 0
+    },
+    "Wcareer": {
+      "stars": 2,
+      "forks": 4
+    }
+  },
+  "flowframex_version": "v1.1.0",
+  "blog": {
+    "total_posts": 14,
+    "latest": [
+      {
+        "title": "LiteLLM Critical Security Advisory (CVSS 10.0): Unauthenticated File Read, Master Key Exposure, and Enterprise AI Gateway Hardening",
+        "url": "https://www.sameerbagul.com/blog/litellm-critical-security-advisory-ai-gateway-remediation",
+        "category": "AI Security",
+        "read_time": "12 min read",
+        "date": "Oct 28, 2026"
+      },
+      {
+        "title": "Liquid AI LFM3: Tri-Hybrid Architecture, 256K Context, and the Engineering of 1GB Edge AI Models",
+        "url": "https://www.sameerbagul.com/blog/liquid-ai-lfm3-hybrid-architecture-edge-models",
+        "category": "Model Optimization",
+        "read_time": "12 min read",
+        "date": "Oct 27, 2026"
+      },
+      {
+        "title": "Google DeepMind Genie 4: Architectural Blueprint of Action-Controllable Interactive World Models and Multimodal Simulation",
+        "url": "https://www.sameerbagul.com/blog/genie-4-google-deepmind-interactive-world-models",
+        "category": "AI Systems",
+        "read_time": "12 min read",
+        "date": "Oct 27, 2026"
+      }
+    ]
+  }
+}
