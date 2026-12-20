@@ -1,21 +1,21 @@
 {
   "username": "Sameer-Bagul",
-  "generated_at": "2026-12-19T08:49:24Z",
+  "generated_at": "2026-12-20T12:28:47Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 2671,
-  "active_days": 280,
-  "avg_per_active_day": 9.5,
+  "total_contributions": 2640,
+  "active_days": 273,
+  "avg_per_active_day": 9.7,
   "current_streak": {
     "length": 4,
     "start": "2026-12-16",
     "end": "2026-12-19"
   },
   "longest_streak": {
-    "length": 40,
-    "start": "2025-12-14",
+    "length": 33,
+    "start": "2025-12-21",
     "end": "2026-01-22"
   },
   "best_day": {
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 105
+      "total": 73
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 35
+      "total": 36
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 6,
-      "level": 1
-    },
-    {
-      "date": "2025-12-15",
-      "count": 7,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-17",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-18",
-      "count": 9,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-12-20",
-      "count": 3,
-      "level": 1
-    },
     {
       "date": "2025-12-21",
       "count": 7,
@@ -1929,8 +1894,13 @@
     },
     {
       "date": "2026-12-19",
-      "count": 1,
+      "count": 2,
       "level": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0,
+      "level": 0
     }
   ]
 }
