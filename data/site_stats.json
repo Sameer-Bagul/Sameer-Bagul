@@ -1,6 +1,6 @@
 {
   "github": {
-    "public_repos": 143,
+    "public_repos": 144,
     "followers": 21
   },
   "repos": {
@@ -29,7 +29,7 @@
       "forks": 4
     }
   },
-  "flowframex_version": "v1.1.0",
+  "flowframex_version": "v1.2.0",
   "blog": {
     "total_posts": 14,
     "latest": [
